@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.8
+
+- Sky is in the theme preset snippet for every language
+- hover, quick docs and completion know goome_window_icon and the other goome 0.5.8 names
+- Update goome works on C# projects that keep versions in Directory.Packages.props, that needs goome-cli 0.5.8
+
 ## 0.5.7
 
 - new Update goome button: checks the newest goome for your project and bumps it, it is in the side bar and the command palette (goome: Update goome), asks before it changes anything and before it runs the restore command
