@@ -536,7 +536,7 @@
     "prefix": "goome-theme-preset",
     "description": "use a built in theme",
     "body": [
-      "goome_ui_theme_preset(goome_ui_theme(u), GOOME_PRESET_${1|DARK,LIGHT,MIDNIGHT,PAPER,MINT,HIGH_CONTRAST,ROSE|});"
+      "goome_ui_theme_preset(goome_ui_theme(u), GOOME_PRESET_${1|DARK,LIGHT,MIDNIGHT,PAPER,MINT,HIGH_CONTRAST,ROSE,SKY|});"
     ]
   },
   "goome theme make": {

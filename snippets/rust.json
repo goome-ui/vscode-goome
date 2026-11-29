@@ -514,7 +514,7 @@
     "prefix": "goome-theme-preset",
     "description": "use a built in theme",
     "body": [
-      "let _ = ui.theme().set_preset(goome::PRESET_${1|DARK,LIGHT,MIDNIGHT,PAPER,MINT,HIGH_CONTRAST,ROSE|});"
+      "let _ = ui.theme().set_preset(goome::PRESET_${1|DARK,LIGHT,MIDNIGHT,PAPER,MINT,HIGH_CONTRAST,ROSE,SKY|});"
     ]
   },
   "goome theme make": {

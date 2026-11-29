@@ -540,7 +540,7 @@
     "prefix": "goome-theme-preset",
     "description": "use a built in theme",
     "body": [
-      "ui.Theme.Preset(Preset.${1|Dark,Light,Midnight,Paper,Mint,HighContrast,Rose|});"
+      "ui.Theme.Preset(Preset.${1|Dark,Light,Midnight,Paper,Mint,HighContrast,Rose,Sky|});"
     ]
   },
   "goome theme make": {
